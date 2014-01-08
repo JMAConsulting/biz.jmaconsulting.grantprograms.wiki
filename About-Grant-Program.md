@@ -1,0 +1,1 @@
+The [README.md](https://github.com/JMAConsulting/biz.jmaconsulting.grantprograms/blob/master/README.md) file contains a good description of the module and how to deploy it.
