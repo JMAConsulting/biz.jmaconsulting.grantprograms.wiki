@@ -8,9 +8,11 @@ Here's how this extension offers the ability to allocate and approve grants base
 
 ## Create a grant program
 ![](https://user-images.githubusercontent.com/3735621/46631204-6535e880-cb64-11e8-8fd4-695f88455f8c.png)
+A grant program is created, with allocation amount $500 and 'Best To Worst, Fully Funded' algorithm is chosen. 
 
 ## Submit Grant Applications
-You can submit grant applications via front end (see [Grant Application Extension](https://github.com/JMAConsulting/biz.jmaconsulting.grantapplications)) using Grant Application page or backend via 'New Grant' form.
+You can submit GA (Grant Applications) via front end (see [Grant Application Extension](https://github.com/JMAConsulting/biz.jmaconsulting.grantapplications)) using Grant Application page or backend via 'New Grant' form. In this example we considered 4 grant applications are present which will be allocated as per grant program created in above step. Here each of the four 'Eligible' applications has $250, $200, $100 and $50 requested amount respectively. Screencast below will show how only three GA (with respective amount $250, $200 and $50) were chosen for allocation as per 'Best To Worst, Fully Funded' algorithm.
+![screencast-after](https://user-images.githubusercontent.com/3735621/46653689-5da62c00-cbc4-11e8-84e8-4b2621fde584.gif)
 
 
 
