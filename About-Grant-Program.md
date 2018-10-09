@@ -11,10 +11,20 @@ Here's how this extension offers the ability to allocate and approve grants base
 A grant program is created, with allocation amount $500 and 'Best To Worst, Fully Funded' algorithm is chosen. 
 
 ## Submit Grant Applications
-You can submit GA (Grant Applications) via front end (see [Grant Application Extension](https://github.com/JMAConsulting/biz.jmaconsulting.grantapplications)) using Grant Application page or backend via 'New Grant' form. In this example we considered 4 grant applications are present which will be allocated as per grant program created in above step. Here each of the four 'Eligible' applications has $250, $200, $100 and $50 requested amount respectively. Screencast below will show how only three GA (with respective amount $250, $200 and $50) were chosen for allocation as per 'Best To Worst, Fully Funded' algorithm.
+You can submit GA (Grant Applications) via front end (see [Grant Application Extension](https://github.com/JMAConsulting/biz.jmaconsulting.grantapplications)) using Grant Application page or backend via 'New Grant' form. 
+
+## Grant Allocation
+In this example we considered 4 grant applications which will be allocated as per the grant program's allocation algorithm created in above step. Here each of the four 'Eligible' applications has $250, $200, $100 and $50 requested amount respectively. Screencast below will show how only three GA (with respective amount $250, $200 and $50) were chosen for allocation as per 'Best To Worst, Fully Funded' algorithm.
 ![screencast-after](https://user-images.githubusercontent.com/3735621/46653689-5da62c00-cbc4-11e8-84e8-4b2621fde584.gif)
 
-
+## Grant payment
+1. Go to ```Find Grants```.
+2. Select those three approved Grants from search result.
+3. Choose task 'Pay Grants'
+4. Fill the payment details and submit.
+5. Upon submission, user is redirected to 'Grant Payment' activity page where a zip file is attached, which contain printed CSV and PDF payment receipt. Here's the [zip](https://github.com/JMAConsulting/biz.jmaconsulting.grantprograms/files/2459530/GrantPayment_20181009042046.zip) file created in this case.
+![screencast-after](https://user-images.githubusercontent.com/3735621/46656630-20459c80-cbcc-11e8-9c8d-875b6ee7e524.gif)
+ 
 
 
   
